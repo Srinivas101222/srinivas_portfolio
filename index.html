@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="styl.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+  
+
+  <title>Portfolio website</title>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="50">
+  <div>
+    <header id="header">
+      <a href="#" class="logo"></a>
+      <nav>
+  <a href="#" class="logo" style="color:rgb(230, 236, 241)">Srinivas</a>
+  <a href="#about">About</a>
+  <a href="#Skills">Skills</a>
+  <a href="#Services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+    </header>
+
+    <section class="home">
+      <div class="home-img" >
+        <img src="mai.png" alt="">
+      </div>
+      <div class="home content">
+        <div>
+          <h1>Hi,it's <span>Srinivas</span></h1>
+          <h3 class="typing-text">i'm a <span></span></h3>
+          <h3 id="para">Build for the soul, not just the screen." Or, if you'd like something a bit different:"Code
+            with grit, design with heart."</h3>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/srinivas-r-9b3334298" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/Srinivas101222" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://twitter.com/your-username" target="_blank">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="https://www.instagram.com/nivaseyy_10" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+        <a href="#" class="btn">Hire me</a>
+      </div>
+    </section>
+    <script>
+      window.addEventListener("scroll", () => {
+        const header = document.getElementById("header");
+        header.classList.toggle("scrolled", window.scrollY > 50);
+      });
+    </script>
+    
+
+    <!-- about me -->
+<div class="container about-section" id="about">
+  <div class="section-heading">About Me</div>
+
+  <!-- Motivational Quote -->
+  <blockquote class="quote">
+    "Success is not just about what you accomplish, it's about what you inspire others to do."
+  </blockquote>
+
+  <div class="row align-items-center scroll-fade">
+    <!-- Image Column -->
+    <div class="col-md-6">
+      <img src="./images/u.jpg" alt="My Photo" class="about-img">
+    </div>
+
+    <!-- Animated Text Column -->
+    <div class="col-md-6 about-text">
+      <h4>Name</h4>
+      <p>Srinivas R</p>
+
+      <h4>Address</h4>
+      <p>Samayapuram, Trichy, Tamil Nadu</p>
+
+      <h4>Education</h4>
+      <p>
+        School: St. Joseph's College Hr. Sec. School<br>
+        College: K. Ramakrishnan College of Technology<br>
+        Degree: B.E. Computer Science Engineering
+      </p>
+
+      <h4>Certificates</h4>
+      <p>
+        • LaTeX Course Certificate<br>
+        • Data Structure in C (Blood Bank Project)<br>
+        • Python Grocery Inventory System<br>
+        • Java Mobile Tracker Project<br>
+        • DBMS Blogging Platform
+      </p>
+    </div>
+  </div>
+  <script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("animate");
+      }
+    });
+  });
+
+  document.querySelectorAll('.scroll-fade').forEach((el) => observer.observe(el));
+</script>
+
+<style>
+  .scroll-fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease-in-out;
+  }
+
+  .scroll-fade.animate {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+
+</div>
+
+  </div>
+  <!-- Add this where you want the skills rotation to appear -->
+   
+<!-- skills -->
+  <div class="container-fluid px-5" id="Skill">
+    <h1 style="text-align: center; color:rgb(54, 142, 205)"> Skills </h1>
+  </div>
+
+
+  <div id="Skills" class="banner">
+    <div class="slider" style="--quantity: 7">
+      <div class="item" style="--position: 1">
+        <img class="simg" src="images/img1.jpg" alt="">
+        <h2 class="Skills">FULL STACK DEVELOPER</h2>
+      </div>
+      <div class="item" style="--position: 2">
+        <img class="simg" src="images/img2.jpeg" alt="">
+        <h2 class="skills">PYTHON</h2>
+      </div>
+      <div class="item" style="--position: 3">
+        <img class="simg" src="images/img3.jpeg" alt="">
+        <h2 class="Skills">JAVA</h2>
+      </div>
+      <div class="item" style="--position: 4">
+        <img class="simg" src="images/img4.jpg" alt="">
+        <h2 class="skills">WEB DEVELOPER</h2>
+      </div>
+      <div class="item" style="--position: 5">
+        <img class="simg" src="images/img5.jpg" alt="">
+        <h2 class="skills">DATA ANALYTICS</h2>
+      </div>
+      <div class="item" style="--position: 6">
+        <img class="simg" src="images/img6.jpg" alt="">
+        <h2 class="skills">ARTIFICIAL INTELLIGENCE</h2>
+      </div>
+      <div class="item" style="--position: 7">
+        <img class="simg" src="images/img7.jpeg" alt="">
+        <h2 class="skills">PROMPT ENGG</h2>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- services -->
+<div class="container services-section" id="Services">
+  <h2 class="section-heading">My Services</h2>
+
+  <!-- Service 1 -->
+  <div class="row service-item hidden">
+    <div class="col-md-6">
+      <img src="./images/ser1.jpeg" alt="Web Design" class="service-img">
+    </div>
+    <div class="col-md-6">
+      <h3 class="service-title">Web Design</h3>
+      <p class="service-description">
+        I specialize in crafting responsive, aesthetically pleasing, and user-friendly web designs tailored to your business needs.
+        From modern landing pages to full-fledged websites, I ensure your brand is well represented online.
+        Designs are mobile-optimized and performance-tuned.
+      </p>
+    </div>
+  </div>
+
+  <!-- Service 2 -->
+  <div class="row service-item hidden">
+    <div class="col-md-6">
+      <img src="./images/ser2.jpg" alt="UI/UX Design" class="service-img">
+    </div>
+    <div class="col-md-6">
+      <h3 class="service-title">UI/UX Design</h3>
+      <p class="service-description">
+        Creating intuitive and interactive user interfaces with a focus on usability and user experience.
+        I design seamless user journeys and enhance product accessibility using modern tools like Figma and Adobe XD.
+      </p>
+    </div>
+  </div>
+
+  <!-- Service 3 -->
+  <div class="row service-item hidden">
+    <div class="col-md-6">
+      <img src="./images/sre3.jpg" alt="Frontend Development" class="service-img">
+    </div>
+    <div class="col-md-6">
+      <h3 class="service-title">Frontend Development</h3>
+      <p class="service-description">
+        Skilled in HTML, CSS, JavaScript, and frameworks like React and Bootstrap.
+        I convert designs into functional websites with fast load times and accessibility in mind.
+        Every pixel is placed with purpose for modern user interactions.
+      </p>
+    </div>
+  </div>
+
+  <!-- Service 4 -->
+  <div class="row service-item hidden">
+    <div class="col-md-6">
+      <img src="./images/sre4.jpg" alt="Backend Development" class="service-img">
+    </div>
+    <div class="col-md-6">
+      <h3 class="service-title">Backend Development</h3>
+      <p class="service-description">
+        I handle server-side development with Node.js, Express, and MongoDB.
+        Building secure RESTful APIs, authentication systems, and scalable services for web applications.
+        Ensuring data integrity and server performance is my top priority.
+      </p>
+    </div>
+  </div>
+
+  <!-- Service 5 -->
+</div>
+
+<script>
+  const serviceItems = document.querySelectorAll('.service-item');
+
+  const serviceObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  serviceItems.forEach(item => {
+    serviceObserver.observe(item);
+  });
+</script>
+
+
+
+  <!-- contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="text-center" data-aos="fade-up">Contact Me</h2>
+      <div class="row justify-content-center">
+
+        <div class="col-md-5 contact-box m-3" data-aos="fade-right">
+          <h5>Name</h5>
+          <p>Srinivas R</p>
+        </div>
+
+        <div class="col-md-5 contact-box m-3" data-aos="fade-left">
+          <h5>Phone Number</h5>
+          <p>+91 98765 43210</p>
+        </div>
+
+        <div class="col-md-5 contact-box m-3" data-aos="zoom-in-up">
+          <h5>Email</h5>
+          <p>srinivas@email.com</p>
+        </div>
+
+        <div class="col-md-5 contact-box m-3" data-aos="zoom-in-down">
+          <h5>Address</h5>
+          <p>Samayapuram, Trichy, Tamil Nadu, India</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS Animation JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1200,
+      once: true
+    });
+  </script>
+<script>
+  const sections = document.querySelectorAll('#about, #Skills, #Services, #contact');
+  const navLinks = document.querySelectorAll('header nav a[href^="#"]');
+
+  window.addEventListener('scroll', () => {
+    let scrollY = window.scrollY;
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 150;
+      const sectionHeight = section.offsetHeight;
+      const sectionId = section.getAttribute('id');
+
+      if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === `#${sectionId}`) {
+            link.classList.add('active');
+          }
+        });
+      }
+    });
+  });
+</script>
+
+
+</body>
+
+</html>
